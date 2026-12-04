@@ -1,10 +1,16 @@
 <img src="https://i.imgur.com/YSPc73m.png" style="width:64px; height:64px"/>
 <h1> Item Flow (Figma plugin) </h1>
-This plugin allows to create relationships between nodes by visible connecting them with lines.
+It connects nodes with lines.
+<br>
 
-Primary purpose is a design of a complex systems.
- 
-Made for designing a game https://mmo.su
+<h2>Interface:</h2>
+<img width="302" height="374" alt="изображение" src="https://github.com/user-attachments/assets/afdbc36f-f241-4b9e-aaed-16b62eb90fce" />
+
+<h2>Usage:</h2>
+
+1. Select any node
+2. While holding Shift, select another
+3. A line connecting them should appear
 
 <h2>Setup:</h2> 
  
